@@ -1,6 +1,6 @@
 from django.db import models
 from django.db.models import OuterRef, Subquery, Avg, Q
-from report.services import run_stored_proc_report
+# from report.services import run_stored_proc_report
 from insuree.models import Insuree, Family
 import qrcode
 from io import BytesIO
